@@ -1,7 +1,8 @@
--- Ghostty
+-- Rex
 hs.hotkey.bind({ 'command' }, 'escape', function()
   -- local BUNDLE_ID = 'net.kovidgoyal.kitty'
-  local BUNDLE_ID = 'com.mitchellh.ghostty'
+  -- local BUNDLE_ID = 'com.mitchellh.ghostty'
+  local BUNDLE_ID = 'com.superlogical.rex'
   local app = hs.application.get(BUNDLE_ID)
   if app ~= nil and app:isFrontmost() then
     app:hide()

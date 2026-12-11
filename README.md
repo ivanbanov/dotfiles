@@ -68,6 +68,7 @@ A few settings can't be scripted and must be set once by hand:
 
 ## Apps
 
+- 🖥️ `rex` — terminal multiplexer (Cmd+Escape)
 - 🚀 `raycast` — launcher (Option+Space)
 - ✍️ `zed` — editor
 - 🐙 `gh` — GitHub CLI

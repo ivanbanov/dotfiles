@@ -111,6 +111,9 @@ cask "rectangle"
 # Email client
 cask "readdle-spark"
 
+# Terminal multiplexer with persistent sessions
+cask "rex-app"
+
 # Team communication and collaboration software
 cask "slack"
 
